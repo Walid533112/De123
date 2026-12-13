@@ -139,4 +139,52 @@ http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=223011&ext
 http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=223012&extension=ts
 #EXTINF:-1 group-title="AR| BOX OFFICE 4K ▶ بوكس اوفيس",AR: BOX OFFICE 69 4K
 http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=223013&extension=ts
-
+#EXTM3U url-tvg="https://iptv-org.github.io/iptv/index.m3u"
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",### BEIN ENTERTAINMENT SS ###
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=708971&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN  MOVIES 1 ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824121&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN  MOVIES 2 ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824120&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN  MOVIES 3 ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824119&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN  MOVIES 4 ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824118&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN SERIE 1 ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824117&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN SERIE 2 ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824116&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN DRAMA 1 ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824115&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN HGTV ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824114&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN TRAVEL ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824113&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN FATAFEAT ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824112&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN FOOD NETWORK ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824111&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN NAT GEO ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824110&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN NAT GEO WILD ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824109&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN DISCOVERY ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824108&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN DISCOVERY FAMILY ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824107&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN ANIMAL PLANET ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824106&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN BBC EARTH ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824105&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN BOOMERANG ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824104&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN DISNEYJUNIOR ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824102&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN CN ARABIA ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824101&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN BRAEEM ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824100&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN CARTONITO ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824099&extension=ts
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT SS ▶ الترفيهية",SS: BEIN JUNIOR ᵁᴴᴰ
+http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=824098&extension=ts
